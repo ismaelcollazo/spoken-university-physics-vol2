@@ -14,6 +14,7 @@ they are named in `PRINT_PAGES_WITHOUT_AUDIO.md`.
 
 - 753 pages; total running time 38.1 hours
 - Play any page from `index.html` or `Play-a-Page.html` — the two files are the same player under two names, differing only in the page title ("Index" in `index.html`, "Page Player" in `Play-a-Page.html`); every entry, count, and running time is identical — or open the files in `Audio/Pages/` directly (file names carry the print-page number)
+- The player opens with a Contents list and a search box: jump to the Preface, any chapter, the Back Matter, the Answer Key, or the Index by name, or search by print page number — every play control is labeled with its print page
 - `FINAL_MANIFEST.csv` lists every page with its size, duration, and SHA256
 - `AUDIT.md` and `audit-receipts/` carry the audit record for this edition
 
